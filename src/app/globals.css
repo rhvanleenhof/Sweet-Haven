@@ -21,7 +21,14 @@
   --sky: #00bbf9;
   --sky-light: #d6f3fd;
   --sky-deep: #0369a1;
+  --chocolate-50: #faf6f1;
+  --chocolate-100: #f0e6d9;
+  --chocolate-200: #dcc5ad;
+  --chocolate-300: #c4a078;
+  --chocolate-400: #a67c52;
+  --chocolate-500: #8b5e3c;
   --chocolate-600: #6b4423;
+  --chocolate-700: #4a2f1a;
   --chocolate-800: #3d2614;
   --chocolate-900: #2c1810;
 }
@@ -47,7 +54,14 @@
   --color-sky: var(--sky);
   --color-sky-light: var(--sky-light);
   --color-sky-deep: var(--sky-deep);
+  --color-chocolate-50: var(--chocolate-50);
+  --color-chocolate-100: var(--chocolate-100);
+  --color-chocolate-200: var(--chocolate-200);
+  --color-chocolate-300: var(--chocolate-300);
+  --color-chocolate-400: var(--chocolate-400);
+  --color-chocolate-500: var(--chocolate-500);
   --color-chocolate-600: var(--chocolate-600);
+  --color-chocolate-700: var(--chocolate-700);
   --color-chocolate-800: var(--chocolate-800);
   --color-chocolate-900: var(--chocolate-900);
   --font-sans: var(--font-geist-sans);
@@ -58,4 +72,30 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.rainbow-gradient {
+  background: linear-gradient(
+    90deg,
+    #ef4444,
+    #f97316,
+    #eab308,
+    #22c55e,
+    #3b82f6,
+    #8b5cf6,
+    #ec4899
+  );
+}
+
+.rainbow-gradient-soft {
+  background: linear-gradient(
+    135deg,
+    #fecaca 0%,
+    #fed7aa 16%,
+    #fef08a 33%,
+    #bbf7d0 50%,
+    #bfdbfe 66%,
+    #ddd6fe 83%,
+    #fbcfe8 100%
+  );
 }

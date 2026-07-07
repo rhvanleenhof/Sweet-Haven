@@ -44,13 +44,13 @@ export function CartContent() {
               key={item.product.id}
               className="flex gap-4 rounded-2xl border border-berry/10 bg-white p-4 shadow-sm sm:items-center"
             >
-              <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl">
+              <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-cream">
                 <Image
                   src={item.product.image}
                   alt={item.product.name}
                   fill
                   sizes="80px"
-                  className="object-cover"
+                  className="object-contain p-1"
                 />
               </div>
               <div className="flex flex-1 flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
