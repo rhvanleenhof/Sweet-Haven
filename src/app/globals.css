@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fff8fb;
+  --foreground: #2d1b2e;
+  --cream: #fff8fb;
+  --berry: #e84393;
+  --berry-light: #fce4ef;
+  --berry-deep: #a61d69;
+  --coral: #ff6b35;
+  --coral-light: #ffe8dc;
+  --coral-deep: #c2410c;
+  --sunshine: #ffd23f;
+  --sunshine-light: #fff6d6;
+  --mint: #2ec4b6;
+  --mint-light: #d9f5f2;
+  --mint-deep: #0e7c72;
+  --lavender: #9b5de5;
+  --lavender-light: #ede4fb;
+  --lavender-deep: #6d28d9;
+  --sky: #00bbf9;
+  --sky-light: #d6f3fd;
+  --sky-deep: #0369a1;
+  --chocolate-600: #6b4423;
+  --chocolate-800: #3d2614;
+  --chocolate-900: #2c1810;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-cream: var(--cream);
+  --color-berry: var(--berry);
+  --color-berry-light: var(--berry-light);
+  --color-berry-deep: var(--berry-deep);
+  --color-coral: var(--coral);
+  --color-coral-light: var(--coral-light);
+  --color-coral-deep: var(--coral-deep);
+  --color-sunshine: var(--sunshine);
+  --color-sunshine-light: var(--sunshine-light);
+  --color-mint: var(--mint);
+  --color-mint-light: var(--mint-light);
+  --color-mint-deep: var(--mint-deep);
+  --color-lavender: var(--lavender);
+  --color-lavender-light: var(--lavender-light);
+  --color-lavender-deep: var(--lavender-deep);
+  --color-sky: var(--sky);
+  --color-sky-light: var(--sky-light);
+  --color-sky-deep: var(--sky-deep);
+  --color-chocolate-600: var(--chocolate-600);
+  --color-chocolate-800: var(--chocolate-800);
+  --color-chocolate-900: var(--chocolate-900);
+  --font-sans: var(--font-geist-sans);
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
